@@ -1,0 +1,5 @@
+template_key,language,subject_template,body_template,is_active,updated_at
+INVITE_INITIAL,EN,Invitation: {{EVENT_NAME}},Hi {{FIRST_NAME}}. We would like to invite you to speak at {{EVENT_NAME}}. Topic: {{TOPIC_TITLE}}. Session: {{SESSION_START}} - {{SESSION_END}}. Venue: {{VENUE}}.,true,
+INVITE_INITIAL,HU,Meghivas: {{EVENT_NAME}},Szia {{FIRST_NAME}}. Szeretnenk meghivni eloadonak a(z) {{EVENT_NAME}} esemenyre. Tema: {{TOPIC_TITLE}}. Idopont: {{SESSION_START}} - {{SESSION_END}}. Helyszin: {{VENUE}}.,true,
+CONFIRMATION,EN,Confirmed: {{EVENT_NAME}},Hi {{FIRST_NAME}}. Your session is confirmed for {{EVENT_NAME}}. Topic: {{TOPIC_TITLE}}. Time: {{SESSION_START}} - {{SESSION_END}}.,true,
+CONFIRMATION,HU,Visszaigazolas: {{EVENT_NAME}},Szia {{FIRST_NAME}}. Az eloadoi sessionod vissza lett igazolva a(z) {{EVENT_NAME}} esemenyre. Tema: {{TOPIC_TITLE}}. Idopont: {{SESSION_START}} - {{SESSION_END}}.,true,

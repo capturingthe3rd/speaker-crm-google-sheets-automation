@@ -1,0 +1,2 @@
+event_id,event_name,timezone,start_date,end_date,venue,default_language,status,calendar_id,updated_at
+EVT-2026-03-BUD,Budapest Speaker Summit,Europe/Budapest,2026-03-20,2026-03-20,Budapest Congress Center,EN,ACTIVE,calendar-id@example.com,2026-02-23T00:00:00Z

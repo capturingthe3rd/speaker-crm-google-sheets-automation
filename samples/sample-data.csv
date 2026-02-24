@@ -1,0 +1,7 @@
+speaker_id,event_id,first_name,last_name,email,language_pref,topic_title,session_start,session_end,session_timezone,status,calendar_event_id,last_email_template,last_email_message_id,last_contacted_at,version,updated_at
+SPK-001,EVT-2026-03-BUD,Anna,Nagy,anna.nagy@example.com,HU,Scaling Partnerships,2026-03-20T09:00:00+01:00,2026-03-20T09:30:00+01:00,Europe/Budapest,NEW,,,,,1,
+SPK-002,EVT-2026-03-BUD,Mark,Evans,mark.evans@example.com,EN,Revenue Ops Flywheel,2026-03-20T10:00:00+01:00,2026-03-20T10:30:00+01:00,Europe/Budapest,CONFIRMED,,,,,1,
+SPK-003,EVT-2026-03-BUD,Luca,Rossi,luca.rossi@example.com,AUTO,Commercial Storytelling,2026-03-20T11:00:00+01:00,2026-03-20T11:30:00+01:00,Europe/Budapest,CANCELLED,,,,,1,
+SPK-004,EVT-2026-03-BUD,Eva,Kovacs,eva.kovacs@example.com,HU,Channel Expansion,2026-03-20T12:00:00+01:00,2026-03-20T12:30:00+01:00,Europe/Budapest,NEW,,,,,1,
+SPK-005,EVT-2026-03-BUD,John,Lee,john.lee@example.com,EN,Product-Led Growth,2026-03-20T13:00:00+01:00,2026-03-20T13:30:00+01:00,Europe/Budapest,CONFIRMED,,,,,2,
+SPK-006,EVT-2026-03-BUD,Sara,Hoffman,sara.hoffman@example.com,AUTO,AI in Event Ops,2026-03-20T14:00:00+01:00,2026-03-20T14:30:00+01:00,Europe/Budapest,NEW,,,,,1,
